@@ -1,6 +1,22 @@
 Welcome to the d3three wiki!
 
-# Scatter Plot Options #
+# Configuration #
+
+Syntax:
+
+```
+chart.config({hash})
+```
+
+For example:
+
+```javascript
+var scatterChart = new D3THREE.Scatter(scatter);
+scatterChart.config({color: 0xff00ff});
+scatter.render(scatterChart, threeData);
+```
+
+## Scatter Plot Options ##
 
 ```
 color: color of scatter point
@@ -12,7 +28,7 @@ pointRadius: size of scatter point
 }
 ```
 
-# Surface Plot Options #
+## Surface Plot Options ##
 
 ```
 color: color of surface
