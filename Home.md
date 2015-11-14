@@ -74,14 +74,14 @@ z.domain([min, max]);
 3. Create x, y, z axis:
 
 ```javascript
-var xAxis = d3three.axis(scatter)
+var xAxis = D3THREE.createAxis(scatter)
                 .scale(x)
                 .orient("x")
                 .tickFormat(d3.time.format("%m-%d-%y"));
-var yAxis = d3three.axis(scatter)
+var yAxis = D3THREE.createAxis(scatter)
                 .scale(y)
                 .orient("y");
-var zAxis = d3three.axis(scatter)
+var zAxis = D3THREE.createAxis(scatter)
                 .scale(z)
                 .orient("z");
 
